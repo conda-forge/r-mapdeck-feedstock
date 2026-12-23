@@ -3,7 +3,7 @@
 
 package:
   name: r-mapdeck
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 33c5ce5fa8bdfe15e0a965d95d3b0672fd5b70a3f9f91acee11a6a4320b4aa5f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
